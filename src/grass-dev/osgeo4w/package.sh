@@ -148,7 +148,6 @@ pacman --noconfirm -Syu --needed \
 	git \
 	mingw-w64-x86_64-pkg-config \
 	mingw-w64-x86_64-gcc \
-	mingw-w64-x86_64-ccache \
 	mingw-w64-x86_64-zlib \
 	mingw-w64-x86_64-libiconv \
 	mingw-w64-x86_64-bzip2 \
