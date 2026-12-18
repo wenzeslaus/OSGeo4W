@@ -93,9 +93,13 @@ pacman --noconfirm -Syu --needed \
 	mingw-w64-x86_64-gettext \
 	mingw-w64-x86_64-libsystre \
 	mingw-w64-x86_64-libwinpthread-git \
-	mingw-w64-x86_64-fftw \
-	mingw-w64-x86_64-openblas \
 	mingw-w64-x86_64-readline
+
+# MSYS2 no longer builds these packages for MINGW64, so install the
+# last builds from the archive of the repository.
+pacman --noconfirm -U --needed \
+	https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-fftw-3.3.11-2-any.pkg.tar.zst \
+	https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-openblas-0.3.34-1-any.pkg.tar.zst
 
 cd ../$p
 
